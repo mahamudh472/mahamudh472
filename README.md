@@ -93,7 +93,6 @@ I am a web developer with a profound love for Python and the art of programming.
   <tr>
     <td width="33%" valign="top">
       <strong>Real-Time & Background Processing</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Django%20Channels-092E20?style=flat-square&logo=django&logoColor=white" alt="Django Channels" />
       <img src="https://img.shields.io/badge/WebSockets-0A66C2?style=flat-square&logo=socket.io&logoColor=white" alt="WebSockets" />
       <img src="https://img.shields.io/badge/Celery%20Beat-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery Beat" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
